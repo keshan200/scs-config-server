@@ -1,12 +1,12 @@
 spring:
   application:
-    name: Config-Server
+    name: config-server
 
   cloud:
     config:
       server:
         git:
-          uri: https://github.com/ITS-2130-ECA-HDSE-69-70/Capstone-Project-Configurations.git
+          uri: https://github.com/keshan200/SmartLogix-Configurations.git
           search-paths: platform,services
         native:
           search-locations:
